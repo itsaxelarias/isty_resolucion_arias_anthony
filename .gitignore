@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+venv/
+env/
+.ipynb_checkpoints/
+
+# Data/Models/Outputs (se generan)
+data/*.csv
+models/*.joblib
+outputs/*
+
+# SO/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# PDF index cache
+docs/loes_index.json
